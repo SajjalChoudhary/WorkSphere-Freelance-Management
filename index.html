@@ -1,0 +1,1518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="data:,">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#1D2940">
+    <meta name="description" content="WorkSphere - manage freelance projects, clients, tasks, invoices and payments in one place.">
+    <title>WorkSphere | Freelance Management</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css?v=6">
+    <link rel="stylesheet" href="responsive.css?v=15">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+
+<div class="app-container">
+
+
+<!-- Sidebar -->
+<aside class="sidebar">
+
+    <!-- Logo -->
+    <div class="logo">
+        <h2>Work<span>Sphere</span></h2>
+        <p class="logo-tagline" id="logoTagline"></p>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sidebar-nav">
+
+        <p class="nav-heading">MENU</p>
+
+        <!-- Dashboard -->
+        <a href="#" class="nav-link active" id="dashboardNav">
+            <i class="fa-solid fa-house"></i>
+            <span>Dashboard</span>
+        </a>
+
+        <!-- Projects -->
+        <a href="#projects" class="nav-link" id="projectsNav">
+            <i class="fa-solid fa-folder"></i>
+            <span>Projects</span>
+        </a>
+
+        <!-- Clients -->
+        <a href="#" class="nav-link" id="clientsNav">
+            <i class="fa-solid fa-users"></i>
+            <span>Clients</span>
+        </a>
+
+        <!-- Tasks -->
+        <a href="#" class="nav-link" id="tasksNav">
+            <i class="fa-solid fa-list-check"></i>
+            <span>Tasks</span>
+        </a>
+
+
+<a href="#" class="nav-link" id="teamNav">
+    <i class="fa-solid fa-users"></i>
+    <span>Team Management</span>
+</a>
+
+<a href="#" class="nav-link" id="timeTrackingNav">
+    <i class="fa-solid fa-stopwatch"></i>
+    <span>Time Tracking</span>
+</a>
+
+<a href="#" class="nav-link" id="calendarNav">
+    <i class="fa-solid fa-calendar-days"></i>
+    <span>Calendar</span>
+</a>
+
+
+<a href="#" class="nav-link" id="invoicesNav">
+    <i class="fa-solid fa-file-invoice-dollar"></i>
+    <span>Invoices</span>
+</a>
+
+<a href="#" class="nav-link" id="paymentsNav">
+    <i class="fa-solid fa-credit-card"></i>
+    <span>Payments</span>
+</a>
+
+<a href="#" class="nav-link" id="budgetNav">
+    <i class="fa-solid fa-wallet"></i>
+    <span>Budget</span>
+
+</a>
+
+
+<a href="#" class="nav-link" id="filesNav">
+    <i class="fa-solid fa-folder-open"></i>
+    <span>Files</span>
+</a>
+
+<a href="#" class="nav-link" id="notesNav">
+    <i class="fa-solid fa-note-sticky"></i>
+    <span>Notes</span>
+</a>
+
+<a href="#" class="nav-link" id="kanbanNav">
+    <i class="fa-solid fa-table-columns"></i>
+    <span>Kanban Board</span>
+</a>
+
+
+
+<!-- Notifications -->
+
+<a href="#" class="nav-link" id="notificationsNav">
+    <i class="fa-solid fa-bell"></i>
+    <span>Notifications</span>
+    <span class="notification-badge" id="unreadNotificationBadge">0</span>
+</a>
+
+
+        <!-- Reports -->
+        <a href="#" class="nav-link" id="reportsNav">
+            <i class="fa-solid fa-chart-column"></i>
+            <span>Reports</span>
+        </a>
+
+
+<button class="export-report-btn" id="exportReportsBtn">
+    <i class="fa-solid fa-file-csv"></i>
+    Export Reports
+</button>
+
+<button class="export-report-btn pdf-export-btn" id="exportPDFBtn">
+    <i class="fa-solid fa-file-pdf"></i>
+    Export PDF
+</button>
+
+
+        <p class="nav-heading">GENERAL</p>
+
+        <!-- Settings -->
+        <a href="#" class="nav-link" id="settingsNav">
+            <i class="fa-solid fa-gear"></i>
+            <span>Settings</span>
+        </a>
+
+        <a href="#" class="nav-link" id="profileNav">
+    <i class="fa-solid fa-user"></i>
+    <span>My Profile</span>
+</a>
+
+    </nav>
+
+</aside>
+
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <div class="welcome-text">
+                <h2>Dashboard</h2>
+                <p>Welcome back! Here's your overview.</p>
+            </div>
+
+            <div class="topbar-actions">
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+
+                <button class="icon-btn" id="topbarNotificationBtn" aria-label="Open notifications">
+                    <i class="fa-regular fa-bell"></i>
+                </button>
+
+                <div class="user-profile">
+                    <div class="user-avatar">SA</div>
+
+                    <div class="user-info">
+                        <h4>Sajal Ali</h4>
+                        <span>Freelancer</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Dashboard Area -->
+        <section class="dashboard-content" id="dashboardSection">
+
+            <h1>Overview</h1>
+
+            <p>Your freelance business at a glance.</p>
+
+
+<div class="stats-container">
+
+    <div class="stat-card">
+
+        <h3>Active Projects</h3>
+    <h2 id="activeProjects">0</h2>
+        <p>Currently running projects</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Total Clients</h3>
+        <h2 id="totalClients">0</h2>
+        <p>Your registered clients</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Pending Tasks</h3>
+        <h2 id="pendingTasks">0</h2>
+        <p>Tasks waiting for completion</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Total Earnings</h3>
+        <h2 id="totalEarnings">$0</h2>
+        <p>Your total project earnings</p>
+    </div>
+
+</div>
+
+<!-- Project Overview Chart -->
+<section class="chart-section">
+
+    <div class="section-header">
+        <div>
+            <h2>Project Overview</h2>
+            <p>Monthly project performance</p>
+        </div>
+    </div>
+
+    <div class="chart-card">
+        <canvas id="projectChart"></canvas>
+    </div>
+
+</section>
+
+<!-- Earnings Overview Chart -->
+<section class="chart-section">
+
+    <div class="section-header">
+        <div>
+            <h2>Earnings Overview</h2>
+            <p>Monthly income performance</p>
+        </div>
+    </div>
+
+    <div class="chart-card">
+        <canvas id="earningsChart"></canvas>
+    </div>
+
+</section>
+
+<!-- RECENT ACTIVITY -->
+
+<section class="activity-section">
+
+    <div class="section-header">
+        <div>
+            <h2>Recent Activity</h2>
+            <p>Latest updates from your workspace</p>
+        </div>
+    </div>
+
+<div class="activity-card" id="activityList">
+    </div>
+
+
+</section>
+
+
+<!-- QUICK ACTIONS -->
+
+<section class="quick-actions-section">
+
+    <div class="section-header">
+        <div>
+            <h2>Quick Actions</h2>
+            <p>Manage your workspace quickly</p>
+        </div>
+    </div>
+
+    <div class="quick-actions-container">
+
+        <button class="quick-action-btn" id="addProjectBtn">
+            <i class="fas fa-folder-plus"></i>
+            <span>New Project</span>
+        </button>
+
+        <button class="quick-action-btn" id="addClientBtn">
+            <i class="fas fa-user-plus"></i>
+            <span>New Client</span>
+        </button>
+
+        <button class="quick-action-btn" id="addTaskBtn">
+            <i class="fas fa-list-check"></i>
+            <span>New Task</span>
+        </button>
+
+        <button class="quick-action-btn" id="createInvoiceBtn">
+            <i class="fas fa-file-invoice"></i>
+            <span>Create Invoice</span>
+        </button>
+
+    </div>
+
+</section>
+
+<!-- Recent Projects Section -->
+
+<div class="recent-projects">
+
+    <div class="section-header">
+        <h2>Recent Projects</h2>
+        <a href="#">View All</a>
+    </div>
+
+    <div class="project-list">
+
+        <div class="project-item">
+            <div class="project-details">
+                <h3>Website Redesign</h3>
+                <p>Client: Sarah Ahmed</p>
+            </div>
+            <span class="project-status progress">In Progress</span>
+        </div>
+
+        <div class="project-item">
+            <div class="project-details">
+                <h3>E-commerce Website</h3>
+                <p>Client: Ali Hassan</p>
+            </div>
+            <span class="project-status completed">Completed</span>
+        </div>
+
+        <div class="project-item">
+            <div class="project-details">
+                <h3>Portfolio Design</h3>
+                <p>Client: Emma Wilson</p>
+            </div>
+            <span class="project-status pending">Pending</span>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Upcoming Deadlines -->
+
+<div class="upcoming-deadlines">
+
+    <div class="section-header">
+        <h2>Upcoming Deadlines</h2>
+        <a href="#">View Calendar</a>
+    </div>
+
+    <div class="dashboard-deadline-list"></div>
+
+
+</div>
+
+
+        </section>
+
+
+<!-- PROJECTS MANAGEMENT SECTION -->
+
+<section class="projects-page" id="projectsSection" style="display: none;">
+
+    <!-- Page Header -->
+    <div class="projects-header">
+        <div>
+            <h1>Projects Management</h1>
+            <p>Manage and organize all your freelance projects.</p>
+        </div>
+
+        <button class="quick-action-btn" id="openProjectFormBtn">
+            <i class="fa-solid fa-plus"></i>
+            <span>Add New Project</span>
+        </button>
+    </div>
+
+    <!-- Project Statistics -->
+<div class="stats-container projects-stats">
+
+        <div class="stat-card">
+            <h3>Total Projects</h3>
+            <h2 id="totalProjectsCount">00</h2>
+            <p>All registered projects</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Active Projects</h3>
+            <h2 id="activeProjectsCount">00</h2>
+            <p>Currently running projects</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Completed Projects</h3>
+            <h2 id="completedProjectsCount">00</h2>
+            <p>Successfully completed</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Pending Projects</h3>
+            <h2 id="pendingProjectsCount">00</h2>
+            <p>Waiting to get started</p>
+        </div>
+
+    </div>
+
+
+    <!-- Project Search and Filters -->
+    <div class="projects-toolbar">
+
+        <div class="project-search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+                type="text"
+                id="projectSearch"
+                placeholder="Search projects..."
+            >
+        </div>
+
+        <select id="projectStatusFilter">
+            <option value="All">All Status</option>
+            <option value="In Progress">In Progress</option>
+            <option value="Completed">Completed</option>
+            <option value="Pending">Pending</option>
+        </select>
+
+    </div>
+
+    <!-- Projects Table -->
+    <div class="projects-table-card">
+
+        <div class="section-header">
+            <div>
+                <h2>All Projects</h2>
+                <p>View and manage your projects</p>
+            </div>
+        </div>
+
+        <div class="projects-table-wrapper">
+
+            <table class="projects-table">
+
+                <thead>
+                    <tr>
+                        <th>Project Name</th>
+                        <th>Client</th>
+                        <th>Deadline</th>
+                        <th>Budget</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="projectsTableBody">
+                    <tr>
+                        <td colspan="6">
+                            No projects added yet.
+                        </td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===== CLIENTS MANAGEMENT SECTION ===== -->
+
+<section class="projects-page" id="clientsSection" style="display: none;">
+
+    <div class="projects-header">
+        <div>
+            <h1>Clients Management</h1>
+            <p>Manage your freelance clients in one place.</p>
+        </div>
+
+        <button class="primary-btn" id="openClientFormBtn">
+            <i class="fa-solid fa-plus"></i>
+            Add New Client
+        </button>
+    </div>
+
+    <!-- CLIENT STATISTICS -->
+
+    <div class="stats-container">
+
+        <div class="stat-card">
+            <h3>Total Clients</h3>
+            <h2 id="totalClientsCount">0</h2>
+            <p>All registered clients</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Active Clients</h3>
+            <h2 id="activeClientsCount">0</h2>
+            <p>Currently working with</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Inactive Clients</h3>
+            <h2 id="inactiveClientsCount">0</h2>
+            <p>Not currently active</p>
+        </div>
+
+    </div>
+
+    <!-- CLIENTS TABLE -->
+
+    <div class="projects-table-container">
+
+        <div class="projects-table-header">
+            <h2>All Clients</h2>
+
+            <input
+                type="text"
+                id="clientSearch"
+                placeholder="Search clients..."
+            >
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Client Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Company</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="clientsTableBody">
+                <!-- Clients will appear here -->
+            </tbody>
+        </table>
+
+    </div>
+
+</section>
+
+
+
+<!-- ===== TASKS MANAGEMENT SECTION ===== -->
+
+<section class="projects-page" id="tasksSection" style="display: none;">
+
+    <!-- PAGE HEADER -->
+
+    <div class="projects-header">
+        <div>
+            <h1>Tasks Management</h1>
+            <p>Organize your work and track your daily tasks.</p>
+        </div>
+
+        <button class="primary-btn" id="openTaskFormBtn">
+            <i class="fa-solid fa-plus"></i>
+            Add New Task
+        </button>
+    </div>
+
+    <!-- TASK STATISTICS -->
+
+    <div class="stats-container">
+
+        <div class="stat-card">
+            <h3>Total Tasks</h3>
+            <h2 id="tasksTotalCount">0</h2>
+            <p>All created tasks</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Pending Tasks</h3>
+            <h2 id="tasksPendingCount">0</h2>
+            <p>Tasks waiting to start</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>In Progress</h3>
+            <h2 id="tasksInProgressCount">0</h2>
+            <p>Currently working on</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Completed Tasks</h3>
+            <h2 id="tasksCompletedCount">0</h2>
+            <p>Successfully completed</p>
+        </div>
+
+    </div>
+
+    <!-- TASKS TABLE -->
+
+    <div class="projects-table-container">
+
+        <div class="projects-table-header">
+
+            <h2>All Tasks</h2>
+
+            <input
+                type="text"
+                id="taskSearch"
+                placeholder="Search tasks..."
+            >
+
+        </div>
+
+        <!-- FILTERS -->
+
+        <div class="task-filters">
+
+            <select id="taskStatusFilter">
+                <option value="All">All Status</option>
+                <option value="Pending">Pending</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Completed">Completed</option>
+            </select>
+
+            <select id="taskPriorityFilter">
+                <option value="All">All Priorities</option>
+                <option value="High">High</option>
+                <option value="Medium">Medium</option>
+                <option value="Low">Low</option>
+            </select>
+
+        </div>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Task Name</th>
+                    <th>Project</th>
+                    <th>Deadline</th>
+                    <th>Priority</th>
+                    <th>Assigned To</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="tasksTableBody">
+                <!-- Tasks will appear here -->
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+<!-- KANBAN BOARD SECTION -->
+
+<section class="dashboard-content" id="kanbanSection" style="display: none;">
+
+    <div class="section-header">
+        <div>
+            <h1>Kanban Board</h1>
+            <p>Manage your tasks with a simple drag and drop board.</p>
+        </div>
+    </div>
+
+
+<div class="kanban-controls">
+
+    <input
+        type="text"
+        id="kanbanSearch"
+        placeholder="Search tasks..."
+    >
+
+    <select id="kanbanPriorityFilter">
+        <option value="All">All Priorities</option>
+        <option value="High">High Priority</option>
+        <option value="Medium">Medium Priority</option>
+        <option value="Low">Low Priority</option>
+    </select>
+
+</div>
+
+
+    <div class="kanban-board">
+
+        <div class="kanban-column">
+            <div class="kanban-column-header">
+                <h3>To Do</h3>
+                <span id="kanbanTodoCount">0</span>
+            </div>
+            <div class="kanban-cards" id="kanbanTodo"></div>
+        </div>
+
+        <div class="kanban-column">
+            <div class="kanban-column-header">
+                <h3>In Progress</h3>
+                <span id="kanbanProgressCount">0</span>
+            </div>
+            <div class="kanban-cards" id="kanbanProgress"></div>
+        </div>
+
+        <div class="kanban-column">
+            <div class="kanban-column-header">
+                <h3>Completed</h3>
+                <span id="kanbanCompletedCount">0</span>
+            </div>
+            <div class="kanban-cards" id="kanbanCompleted"></div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TEAM MANAGEMENT SECTION -->
+
+<section class="dashboard-content" id="teamSection" style="display: none;">
+
+    <div class="section-header">
+        <div>
+            <h1>Team Management</h1>
+            <p>Manage your team members and their responsibilities.</p>
+        </div>
+
+        <button class="primary-btn" id="addTeamMemberBtn">
+            <i class="fa-solid fa-plus"></i>
+            Add Team Member
+        </button>
+    </div>
+
+    <div class="stats-container">
+
+        <div class="stat-card">
+            <h3>Total Members</h3>
+            <h2 id="totalTeamMembers">0</h2>
+            <p>All team members</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Active Members</h3>
+            <h2 id="activeTeamMembers">0</h2>
+            <p>Currently active</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Assigned Tasks</h3>
+            <h2 id="teamAssignedTasks">0</h2>
+            <p>Tasks assigned to team</p>
+        </div>
+
+    </div>
+
+    <div class="projects-table-container">
+
+        <div class="projects-table-header">
+            <h2>Team Members</h2>
+
+            <input
+                type="text"
+                id="teamSearch"
+                placeholder="Search team members..."
+            >
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Member Name</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Assigned Tasks</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="teamTableBody">
+                <!-- Team members appear here -->
+            </tbody>
+        </table>
+
+    </div>
+
+</section>
+
+<!-- Time Tracking Section -->
+<section class="dashboard-content" id="timeTrackingSection" style="display: none;">
+
+    <div class="section-header">
+        <div>
+            <h1>Time Tracking</h1>
+            <p>Track time spent on your tasks and projects.</p>
+        </div>
+    </div>
+
+    <div class="stats-container">
+
+        <div class="stat-card">
+            <h3>Total Tracked Time</h3>
+            <h2 id="totalTrackedTime">0h 0m</h2>
+            <p>All recorded hours</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Today's Time</h3>
+            <h2 id="todayTrackedTime">0h 0m</h2>
+            <p>Time tracked today</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Active Timer</h3>
+            <h2 id="activeTimerCount">0</h2>
+            <p>Currently running</p>
+        </div>
+
+    </div>
+
+    <div class="projects-table-container">
+
+        <div class="projects-table-header">
+            <h2>Task Time Tracker</h2>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Task Name</th>
+                    <th>Project</th>
+                    <th>Total Time</th>
+                    <th>Timer</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="timeTrackingTableBody">
+                <!-- Tasks will appear here -->
+            </tbody>
+        </table>
+
+    </div>
+
+</section>
+
+
+<!-- Calendar Section -->
+<section class="dashboard-content" id="calendarSection" style="display: none;">
+
+    <div class="section-header">
+        <div>
+            <h1>Calendar</h1>
+            <p>View and manage your project and task deadlines.</p>
+        </div>
+    </div>
+
+    <div class="projects-table-container">
+
+        <div class="projects-table-header">
+            <h2>Upcoming Deadlines</h2>
+        </div>
+
+        <div class="calendar-controls">
+            <button id="prevMonthBtn">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <h2 id="calendarMonthYear">November 2026</h2>
+
+            <button id="nextMonthBtn">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <div class="calendar-grid" id="calendarGrid">
+            <!-- Calendar days will appear here -->
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- INVOICES SECTION -->
+<section class="dashboard-content" id="invoicesSection" style="display: none;">
+
+    <div class="section-header">
+        <div>
+            <h1>Invoices Management</h1>
+            <p>Create and manage client invoices.</p>
+        </div>
+
+        <button class="primary-btn" id="addInvoiceBtn">
+            <i class="fa-solid fa-plus"></i>
+            Create Invoice
+        </button>
+    </div>
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <h3>Total Invoices</h3>
+            <h2 id="totalInvoices">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Paid Invoices</h3>
+            <h2 id="paidInvoices">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Pending Invoices</h3>
+            <h2 id="pendingInvoices">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Amount</h3>
+            <h2 id="invoiceTotalAmount">$0</h2>
+        </div>
+
+    </div>
+
+    <div class="projects-table-container">
+
+        <div class="projects-table-header">
+            <h2>All Invoices</h2>
+        </div>
+
+        <div class="table-search">
+            <input
+                type="text"
+                id="invoiceSearch"
+                placeholder="Search invoices..."
+            >
+        </div>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Invoice ID</th>
+                        <th>Client</th>
+                        <th>Amount</th>
+                        <th>Issue Date</th>
+                        <th>Due Date</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="invoicesTableBody"></tbody>
+            </table>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PAYMENTS SECTION -->
+<section class="dashboard-content" id="paymentsSection" style="display: none;">
+
+    <div class="section-header">
+        <div>
+            <h1>Payments Management</h1>
+            <p>Track and manage all client payments.</p>
+        </div>
+
+        <button class="primary-btn" id="addPaymentBtn">
+            <i class="fa-solid fa-plus"></i>
+            Add Payment
+        </button>
+    </div>
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <h3>Total Payments</h3>
+            <h2 id="totalPayments">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Completed Payments</h3>
+            <h2 id="completedPayments">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Pending Payments</h3>
+            <h2 id="pendingPayments">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Received</h3>
+            <h2 id="totalReceived">$0</h2>
+        </div>
+
+    </div>
+
+    <div class="projects-table-container">
+
+        <div class="projects-table-header">
+            <h2>Payment History</h2>
+        </div>
+
+        <div class="table-search">
+            <input
+                type="text"
+                id="paymentSearch"
+                placeholder="Search payments..."
+            >
+        </div>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Payment ID</th>
+                        <th>Client</th>
+                        <th>Invoice ID</th>
+                        <th>Amount</th>
+                        <th>Payment Date</th>
+                        <th>Method</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="paymentsTableBody"></tbody>
+            </table>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BUDGET SECTION -->
+<section class="dashboard-content" id="budgetSection" style="display: none;">
+
+    <div class="section-header">
+        <div>
+            <h1>Budget Management</h1>
+            <p>Track project budgets and manage expenses.</p>
+        </div>
+
+        <button class="primary-btn" id="addExpenseBtn">
+            <i class="fa-solid fa-plus"></i>
+            Add Expense
+        </button>
+    </div>
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <h3>Total Budget</h3>
+            <h2 id="totalBudget">$0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Expenses</h3>
+            <h2 id="totalExpenses">$0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Remaining Budget</h3>
+            <h2 id="remainingBudget">$0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Budget Usage</h3>
+            <h2 id="budgetUsage">0%</h2>
+        </div>
+
+    </div>
+
+    <div class="projects-table-container">
+
+        <div class="projects-table-header">
+            <h2>Expense History</h2>
+        </div>
+
+        <div class="table-search">
+            <input
+                type="text"
+                id="expenseSearch"
+                placeholder="Search expenses..."
+            >
+        </div>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Expense ID</th>
+                        <th>Project</th>
+                        <th>Description</th>
+                        <th>Amount</th>
+                        <th>Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="expensesTableBody"></tbody>
+            </table>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FILES SECTION -->
+<section class="dashboard-content" id="filesSection" style="display: none;">
+
+    <div class="section-header">
+        <div>
+            <h1>Files Management</h1>
+            <p>Upload, organize and manage your project files.</p>
+        </div>
+
+        <button class="primary-btn" id="uploadFileBtn">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+            Upload File
+        </button>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <h3>Total Files</h3>
+            <h2 id="totalFiles">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Storage</h3>
+            <h2 id="totalStorage">0 KB</h2>
+        </div>
+    </div>
+
+    <div class="projects-table-container">
+        <div class="projects-table-header">
+            <h2>Uploaded Files</h2>
+        </div>
+
+        <div class="table-search">
+            <input type="text" id="fileSearch"
+                placeholder="Search files...">
+        </div>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>File Name</th>
+                        <th>File Type</th>
+                        <th>File Size</th>
+                        <th>Upload Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="filesTableBody"></tbody>
+            </table>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- NOTES SECTION -->
+<section class="dashboard-content" id="notesSection" style="display: none;">
+
+    <div class="section-header">
+        <div>
+            <h1>Notes Management</h1>
+            <p>Create and organize your important project notes.</p>
+        </div>
+
+        <button class="primary-btn" id="addNoteBtn">
+            <i class="fa-solid fa-plus"></i>
+            Add Note
+        </button>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <h3>Total Notes</h3>
+            <h2 id="totalNotes">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Recent Notes</h3>
+            <h2 id="recentNotes">0</h2>
+        </div>
+    </div>
+
+    <div class="projects-table-container">
+
+        <div class="projects-table-header">
+            <h2>All Notes</h2>
+        </div>
+
+        <div class="table-search">
+            <input type="text" id="noteSearch"
+                placeholder="Search notes...">
+        </div>
+
+        <div class="notes-grid" id="notesGrid"></div>
+
+    </div>
+
+</section>
+
+
+
+<!-- PROFILE SECTION -->
+<section class="dashboard-content" id="profileSection" style="display: none;">
+
+    <div class="section-header">
+        <div>
+            <h1>My Profile</h1>
+            <p>Manage your personal information and account details.</p>
+        </div>
+    </div>
+
+    <div class="projects-table-container profile-container">
+
+        <div class="projects-table-header">
+            <h2>Personal Information</h2>
+        </div>
+
+        <div class="profile-form">
+
+            <div class="form-group">
+                <label for="profileName">Full Name</label>
+                <input type="text" id="profileName" placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <label for="profileEmail">Email Address</label>
+                <input type="email" id="profileEmail" placeholder="Enter your email">
+            </div>
+
+            <div class="form-group">
+                <label for="profileRole">Role</label>
+                <input type="text" id="profileRole" placeholder="Your role">
+            </div>
+
+            <button class="primary-btn" id="saveProfileBtn">
+                <i class="fa-solid fa-floppy-disk"></i>
+                Save Changes
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SETTINGS SECTION -->
+<section class="dashboard-content" id="settingsSection" style="display: none;">
+
+    <div class="section-header">
+        <div>
+            <h1>Settings</h1>
+            <p>Manage your workspace preferences.</p>
+        </div>
+    </div>
+
+    <div class="projects-table-container profile-container">
+
+        <div class="projects-table-header">
+            <h2>Workspace Settings</h2>
+        </div>
+
+        <div class="profile-form">
+
+            <div class="form-group">
+                <label for="workspaceName">Workspace Name</label>
+                <input type="text" id="workspaceName" placeholder="Enter workspace name">
+            </div>
+
+            <div class="form-group">
+                <label for="workspaceTagline">Workspace Tagline</label>
+                <input type="text" id="workspaceTagline" placeholder="Enter workspace tagline">
+            </div>
+
+            <button class="primary-btn" id="saveSettingsBtn">
+                <i class="fa-solid fa-floppy-disk"></i>
+                Save Settings
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===== REPORTS & ANALYTICS SECTION ===== -->
+
+<section class="projects-page" id="reportsSection" style="display: none;">
+
+    <!-- PAGE HEADER -->
+
+    <div class="projects-header">
+        <div>
+            <h1>Reports & Analytics</h1>
+            <p>Track your freelance business performance.</p>
+        </div>
+    </div>
+
+<!-- Reports Date Filter -->
+
+<div class="report-filter">
+    <label for="reportDateFilter">Filter Reports:</label>
+
+    <select id="reportDateFilter">
+        <option value="all">All Time</option>
+        <option value="7">Last 7 Days</option>
+        <option value="30">Last 30 Days</option>
+        <option value="90">Last 3 Months</option>
+    </select>
+</div>
+
+    <!-- REPORT STATISTICS -->
+
+    <div class="stats-container">
+
+        <div class="stat-card">
+            <h3>Total Projects</h3>
+            <h2 id="reportTotalProjects">0</h2>
+            <p>All created projects</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Completed Projects</h3>
+            <h2 id="reportCompletedProjects">0</h2>
+            <p>Successfully completed</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Clients</h3>
+            <h2 id="reportTotalClients">0</h2>
+            <p>Registered clients</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Tasks</h3>
+            <h2 id="reportTotalTasks">0</h2>
+            <p>All created tasks</p>
+        </div>
+
+    </div>
+
+    <!-- PROJECT PERFORMANCE CHART -->
+
+    <div class="reports-grid">
+
+        <div class="report-card">
+            <div class="report-card-header">
+                <h2>Project Performance</h2>
+                <p>Overview of project statuses</p>
+            </div>
+
+            <div class="report-chart">
+                <canvas id="reportProjectChart"></canvas>
+            </div>
+        </div>
+
+        <!-- TASK ANALYTICS CHART -->
+
+        <div class="report-card">
+            <div class="report-card-header">
+                <h2>Task Analytics</h2>
+                <p>Overview of task completion</p>
+            </div>
+
+            <div class="report-chart">
+                <canvas id="reportTaskChart"></canvas>
+            </div>
+        </div>
+
+        <!-- EARNINGS CHART -->
+
+        <div class="report-card earnings-report-card">
+            <div class="report-card-header">
+                <h2>Earnings Overview</h2>
+                <p>Monthly freelance earnings</p>
+            </div>
+
+            <div class="report-chart">
+                <canvas id="reportEarningsChart"></canvas>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Notifications Section -->
+<section class="dashboard-content" id="notificationsSection" style="display: none;">
+
+    
+<div class="section-header">
+    <div>
+        <h1>Notifications Center</h1>
+        <p>Stay updated with your projects and tasks.</p>
+    </div>
+
+    <button class="clear-all-btn" onclick="clearAllNotifications()">
+        <i class="fa-solid fa-trash"></i>
+        Clear All
+    </button>
+
+
+<button class="mark-all-read-btn" onclick="markAllNotificationsRead()">
+    <i class="fa-solid fa-check-double"></i>
+    Mark All as Read
+</button>
+
+</div>
+
+
+    <div class="notification-stats">
+
+        <div class="stat-card">
+            <h3>Total Notifications</h3>
+            <h2 id="totalNotifications">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Unread Notifications</h3>
+            <h2 id="unreadNotifications">0</h2>
+        </div>
+
+    </div>
+    
+
+
+<div class="notification-search">
+    <i class="fa-solid fa-magnifying-glass"></i>
+
+    <input
+        type="text"
+        id="notificationSearch"
+        placeholder="Search notifications..."
+        oninput="renderNotifications()"
+    >
+</div>
+
+
+<div class="notification-filter">
+    <label for="notificationFilter">Filter Notifications</label>
+
+    <select id="notificationFilter" onchange="renderNotifications()">
+        <option value="all">All Notifications</option>
+        <option value="unread">Unread</option>
+        <option value="read">Read</option>
+        <option value="deadline">Deadline Reminders</option>
+    </select>
+</div>
+
+
+
+    <div class="notification-container" id="notificationList">
+
+        <div class="empty-notifications">
+            <i class="fa-regular fa-bell-slash"></i>
+            <h3>No Notifications Yet</h3>
+            <p>Your important updates will appear here.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    </main>
+
+</div>
+
+
+<!-- GSAP Library -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+<!-- Chart.js Library -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+
+<!-- SweetAlert2 Library -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.5/dist/sweetalert2.all.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
+
+<!-- Main JavaScript -->
+<script src="app.js?v=5"></script>
+<script src="dashboard.js?v=14"></script>
+</body>
+</html>
