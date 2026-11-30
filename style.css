@@ -4447,3 +4447,188 @@ body {
     border-color: #F08AA6 !important;
     box-shadow: 0 0 0 3px rgba(240, 138, 166, 0.13) !important;
 }
+
+
+/* ============================================================
+   MULTI-COLOR STAT CARDS: the same 4 colors in every module
+   ============================================================ */
+
+#clientsSection .stat-card:nth-child(4n+1),
+#tasksSection .stat-card:nth-child(4n+1),
+#teamSection .stat-card:nth-child(4n+1),
+#timeTrackingSection .stat-card:nth-child(4n+1),
+#reportsSection .stat-card:nth-child(4n+1),
+#invoicesSection .stat-card:nth-child(4n+1),
+#paymentsSection .stat-card:nth-child(4n+1),
+#budgetSection .stat-card:nth-child(4n+1),
+#filesSection .stat-card:nth-child(4n+1),
+#notesSection .stat-card:nth-child(4n+1),
+#notificationsSection .stat-card:nth-child(4n+1) {
+    background: linear-gradient(135deg, #26334D, #344563) !important;
+    border: 1px solid rgba(127,168,248, 0.2) !important;
+}
+
+#clientsSection .stat-card:nth-child(4n+1) h2,
+#tasksSection .stat-card:nth-child(4n+1) h2,
+#teamSection .stat-card:nth-child(4n+1) h2,
+#timeTrackingSection .stat-card:nth-child(4n+1) h2,
+#reportsSection .stat-card:nth-child(4n+1) h2,
+#invoicesSection .stat-card:nth-child(4n+1) h2,
+#paymentsSection .stat-card:nth-child(4n+1) h2,
+#budgetSection .stat-card:nth-child(4n+1) h2,
+#filesSection .stat-card:nth-child(4n+1) h2,
+#notesSection .stat-card:nth-child(4n+1) h2,
+#notificationsSection .stat-card:nth-child(4n+1) h2 {
+    color: #F08AA6 !important;
+}
+
+#clientsSection .stat-card:nth-child(4n+1):hover,
+#tasksSection .stat-card:nth-child(4n+1):hover,
+#teamSection .stat-card:nth-child(4n+1):hover,
+#timeTrackingSection .stat-card:nth-child(4n+1):hover,
+#reportsSection .stat-card:nth-child(4n+1):hover,
+#invoicesSection .stat-card:nth-child(4n+1):hover,
+#paymentsSection .stat-card:nth-child(4n+1):hover,
+#budgetSection .stat-card:nth-child(4n+1):hover,
+#filesSection .stat-card:nth-child(4n+1):hover,
+#notesSection .stat-card:nth-child(4n+1):hover,
+#notificationsSection .stat-card:nth-child(4n+1):hover {
+    border-color: #7FA8F8 !important;
+    box-shadow: 0 10px 25px rgba(127,168,248, 0.15) !important;
+    transform: translateY(-4px);
+}
+
+#clientsSection .stat-card:nth-child(4n+2),
+#tasksSection .stat-card:nth-child(4n+2),
+#teamSection .stat-card:nth-child(4n+2),
+#timeTrackingSection .stat-card:nth-child(4n+2),
+#reportsSection .stat-card:nth-child(4n+2),
+#invoicesSection .stat-card:nth-child(4n+2),
+#paymentsSection .stat-card:nth-child(4n+2),
+#budgetSection .stat-card:nth-child(4n+2),
+#filesSection .stat-card:nth-child(4n+2),
+#notesSection .stat-card:nth-child(4n+2),
+#notificationsSection .stat-card:nth-child(4n+2) {
+    background: linear-gradient(135deg, #174C43, #22695A) !important;
+    border: 1px solid rgba(98,214,194, 0.2) !important;
+}
+
+#clientsSection .stat-card:nth-child(4n+2) h2,
+#tasksSection .stat-card:nth-child(4n+2) h2,
+#teamSection .stat-card:nth-child(4n+2) h2,
+#timeTrackingSection .stat-card:nth-child(4n+2) h2,
+#reportsSection .stat-card:nth-child(4n+2) h2,
+#invoicesSection .stat-card:nth-child(4n+2) h2,
+#paymentsSection .stat-card:nth-child(4n+2) h2,
+#budgetSection .stat-card:nth-child(4n+2) h2,
+#filesSection .stat-card:nth-child(4n+2) h2,
+#notesSection .stat-card:nth-child(4n+2) h2,
+#notificationsSection .stat-card:nth-child(4n+2) h2 {
+    color: #7FA8F8 !important;
+}
+
+#clientsSection .stat-card:nth-child(4n+2):hover,
+#tasksSection .stat-card:nth-child(4n+2):hover,
+#teamSection .stat-card:nth-child(4n+2):hover,
+#timeTrackingSection .stat-card:nth-child(4n+2):hover,
+#reportsSection .stat-card:nth-child(4n+2):hover,
+#invoicesSection .stat-card:nth-child(4n+2):hover,
+#paymentsSection .stat-card:nth-child(4n+2):hover,
+#budgetSection .stat-card:nth-child(4n+2):hover,
+#filesSection .stat-card:nth-child(4n+2):hover,
+#notesSection .stat-card:nth-child(4n+2):hover,
+#notificationsSection .stat-card:nth-child(4n+2):hover {
+    border-color: #62D6C2 !important;
+    box-shadow: 0 10px 25px rgba(98,214,194, 0.15) !important;
+    transform: translateY(-4px);
+}
+
+#clientsSection .stat-card:nth-child(4n+3),
+#tasksSection .stat-card:nth-child(4n+3),
+#teamSection .stat-card:nth-child(4n+3),
+#timeTrackingSection .stat-card:nth-child(4n+3),
+#reportsSection .stat-card:nth-child(4n+3),
+#invoicesSection .stat-card:nth-child(4n+3),
+#paymentsSection .stat-card:nth-child(4n+3),
+#budgetSection .stat-card:nth-child(4n+3),
+#filesSection .stat-card:nth-child(4n+3),
+#notesSection .stat-card:nth-child(4n+3),
+#notificationsSection .stat-card:nth-child(4n+3) {
+    background: linear-gradient(135deg, #533447, #75445B) !important;
+    border: 1px solid rgba(240,138,166, 0.2) !important;
+}
+
+#clientsSection .stat-card:nth-child(4n+3) h2,
+#tasksSection .stat-card:nth-child(4n+3) h2,
+#teamSection .stat-card:nth-child(4n+3) h2,
+#timeTrackingSection .stat-card:nth-child(4n+3) h2,
+#reportsSection .stat-card:nth-child(4n+3) h2,
+#invoicesSection .stat-card:nth-child(4n+3) h2,
+#paymentsSection .stat-card:nth-child(4n+3) h2,
+#budgetSection .stat-card:nth-child(4n+3) h2,
+#filesSection .stat-card:nth-child(4n+3) h2,
+#notesSection .stat-card:nth-child(4n+3) h2,
+#notificationsSection .stat-card:nth-child(4n+3) h2 {
+    color: #FFC164 !important;
+}
+
+#clientsSection .stat-card:nth-child(4n+3):hover,
+#tasksSection .stat-card:nth-child(4n+3):hover,
+#teamSection .stat-card:nth-child(4n+3):hover,
+#timeTrackingSection .stat-card:nth-child(4n+3):hover,
+#reportsSection .stat-card:nth-child(4n+3):hover,
+#invoicesSection .stat-card:nth-child(4n+3):hover,
+#paymentsSection .stat-card:nth-child(4n+3):hover,
+#budgetSection .stat-card:nth-child(4n+3):hover,
+#filesSection .stat-card:nth-child(4n+3):hover,
+#notesSection .stat-card:nth-child(4n+3):hover,
+#notificationsSection .stat-card:nth-child(4n+3):hover {
+    border-color: #F08AA6 !important;
+    box-shadow: 0 10px 25px rgba(240,138,166, 0.15) !important;
+    transform: translateY(-4px);
+}
+
+#clientsSection .stat-card:nth-child(4n),
+#tasksSection .stat-card:nth-child(4n),
+#teamSection .stat-card:nth-child(4n),
+#timeTrackingSection .stat-card:nth-child(4n),
+#reportsSection .stat-card:nth-child(4n),
+#invoicesSection .stat-card:nth-child(4n),
+#paymentsSection .stat-card:nth-child(4n),
+#budgetSection .stat-card:nth-child(4n),
+#filesSection .stat-card:nth-child(4n),
+#notesSection .stat-card:nth-child(4n),
+#notificationsSection .stat-card:nth-child(4n) {
+    background: linear-gradient(135deg, #51432B, #796037) !important;
+    border: 1px solid rgba(255,193,100, 0.2) !important;
+}
+
+#clientsSection .stat-card:nth-child(4n) h2,
+#tasksSection .stat-card:nth-child(4n) h2,
+#teamSection .stat-card:nth-child(4n) h2,
+#timeTrackingSection .stat-card:nth-child(4n) h2,
+#reportsSection .stat-card:nth-child(4n) h2,
+#invoicesSection .stat-card:nth-child(4n) h2,
+#paymentsSection .stat-card:nth-child(4n) h2,
+#budgetSection .stat-card:nth-child(4n) h2,
+#filesSection .stat-card:nth-child(4n) h2,
+#notesSection .stat-card:nth-child(4n) h2,
+#notificationsSection .stat-card:nth-child(4n) h2 {
+    color: #62D6C2 !important;
+}
+
+#clientsSection .stat-card:nth-child(4n):hover,
+#tasksSection .stat-card:nth-child(4n):hover,
+#teamSection .stat-card:nth-child(4n):hover,
+#timeTrackingSection .stat-card:nth-child(4n):hover,
+#reportsSection .stat-card:nth-child(4n):hover,
+#invoicesSection .stat-card:nth-child(4n):hover,
+#paymentsSection .stat-card:nth-child(4n):hover,
+#budgetSection .stat-card:nth-child(4n):hover,
+#filesSection .stat-card:nth-child(4n):hover,
+#notesSection .stat-card:nth-child(4n):hover,
+#notificationsSection .stat-card:nth-child(4n):hover {
+    border-color: #FFC164 !important;
+    box-shadow: 0 10px 25px rgba(255,193,100, 0.15) !important;
+    transform: translateY(-4px);
+}
